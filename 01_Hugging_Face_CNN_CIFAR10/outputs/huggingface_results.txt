@@ -1,0 +1,12 @@
+HUGGING FACE HUB RESULTS
+========================================
+Training samples: 50000
+Testing samples: 10000
+Image size: (32, 32)
+Image label: 1
+Class names: ['airplane', 'automobile', 'bird', 'cat', 'deer', 'dog', 'frog', 'horse', 'ship', 'truck']
+
+Model ID: google/vit-base-patch16-224
+Pipeline: image-classification
+Downloads: 12152187
+Likes: 1069
